@@ -1,4 +1,4 @@
-使用近端隨身碟開啟tiny\start
+使用近端隨身碟開啟tiny_2017\start.bat
 
 執行近端Y:\tmp\cmsimfly\python wsgi.py
 
